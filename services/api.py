@@ -11,7 +11,7 @@ from openai import OpenAI
 
 client = OpenAI()
 
-def get_openai_response(prompt):
+def get_openai_response(prompt: str) -> str:
     response = client.chat.completions.create(model="gpt-5.6", messages=[
         {"role": "user", "content": prompt}
     ])

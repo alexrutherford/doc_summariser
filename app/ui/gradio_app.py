@@ -1,4 +1,5 @@
 import gradio as gr
+from services.api import get_openai_response
 
 
 def summarise(text: str) -> str:
@@ -9,7 +10,7 @@ def summarise(text: str) -> str:
     if not text:
         return "Please enter some text."
 
-    return f"Summary placeholder:\n\n{text[:200]}"
+    return get_openai_response(text)
 
 
 demo = gr.Interface(
