@@ -1,12 +1,10 @@
 from fastapi import APIRouter
 
-from app.services.api import get_openai_response
+from services.api import get_openai_response
 
 router = APIRouter()
 
 
 @router.post("/summarise")
 def create_summary(text: str):
-    return {
-        "summary": get_openai_response(text)
-    }
+    return get_openai_response(f'Give me a summary of the following text: {text}')

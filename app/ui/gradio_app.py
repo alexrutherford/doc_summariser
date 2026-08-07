@@ -1,6 +1,6 @@
 import gradio as gr
 from services.api import get_openai_response
-
+from api.documents import create_summary
 
 def summarise(text: str) -> str:
     """
@@ -14,7 +14,7 @@ def summarise(text: str) -> str:
 
 
 demo = gr.Interface(
-    fn=summarise,
+    fn=create_summary,
     inputs=gr.Textbox(
         label="Document text",
         lines=10,
