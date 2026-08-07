@@ -63,9 +63,9 @@ fsspec==2026.6.0
     # via
     #   gradio-client
     #   huggingface-hub
-gradio==6.20.0
+gradio==6.22.0
     # via my-ai-app
-gradio-client==2.5.0
+gradio-client==2.6.0
     # via
     #   gradio
     #   hf-gradio
