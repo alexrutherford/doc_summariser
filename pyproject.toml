@@ -6,6 +6,7 @@ requires-python = ">=3.12"
 dependencies = [
     "fastapi[standard]",
     "gradio",
+    "openai>=2.53.0",
     "uvicorn",
 ]
 
@@ -15,3 +16,4 @@ dev = [
     "ruff",
     "mypy",
 ]
+
