@@ -23,10 +23,10 @@ demo = gr.Interface(
     outputs=gr.Textbox(
         label="Summary"
     ),
-    title="Document Summariser",
+    title="Document Pilar",
     description="A FastAPI + Gradio AI application",
 )
 
 
-#if __name__ == "__main__":
-#    demo.launch()
+if __name__ == "__main__":
+    demo.launch()

@@ -13,12 +13,13 @@ from openai import OpenAI
 client = OpenAI()
 @spaces.GPU
 def get_openai_response(prompt: str) -> str:
-    response = client.chat.completions.create(model="gpt-5.6", messages=[
+    response = client.chat.completions.create(model="gpt-4.1-mini", messages=[
         {"role": "user", "content": prompt}
     ])
     return response.choices[0].message.content
 
-
+#######
+'''
 def get_chatgpt_response(messages):
     headers = {
         "Authorization": f"Bearer {os.environ.get('OPENAI_API_KEY')}",
@@ -32,3 +33,4 @@ def get_chatgpt_response(messages):
     response = httpx.post(API_URL, data=data)
     response.raise_for_status()
     return response.json()
+    '''
