@@ -1,6 +1,7 @@
 import os
 import dotenv
 import httpx
+import spaces
 
 dotenv.load_dotenv()
 
@@ -10,7 +11,7 @@ API_URL = "https://api.openai.com/v1/chat/completions"
 from openai import OpenAI
 
 client = OpenAI()
-
+@spaces.GPU
 def get_openai_response(prompt: str) -> str:
     response = client.chat.completions.create(model="gpt-5.6", messages=[
         {"role": "user", "content": prompt}
